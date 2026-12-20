@@ -1,0 +1,7 @@
+_original_private/
+__pycache__/
+*.pyc
+.venv/
+*.pkl
+out/
+.DS_Store

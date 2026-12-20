@@ -1,0 +1,6 @@
+{
+  "isolated_peaks": null,
+  "mask_windows": [],
+  "exclude_peaks": [],
+  "despike_threshold": 1500
+}

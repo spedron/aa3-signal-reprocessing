@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aa3reprocess"
+version = "0.1.0"
+description = "Baseline, carryover and drift reprocessing for SEAL AA3 segmented-flow analyzer exports"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+dependencies = ["numpy", "openpyxl", "matplotlib"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+aa3reprocess = "aa3reprocess.cli:main"
+
+[tool.setuptools]
+packages = ["aa3reprocess"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
